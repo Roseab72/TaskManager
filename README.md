@@ -1,1 +1,1 @@
-# TaskManager
+This application was developed as a full-stack productivity system focused on helping users manage priorities and track their progress through a simple and responsive interface. Users can add and delete individual tasks, mark them as done to track completed tasks, and delete all tasks at once with a confirmation check. This project focuses on both front-end usability and back-end functionality with database-driven data management across devices
